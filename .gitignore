@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+node_modules/
+pgdata/
+__pycache__/
+.pytest_cache/
+*.log
+# Optional portable Windows runtime
+/node/
