@@ -1,9 +1,10 @@
+import os
 import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import psycopg2
 from psycopg2.extras import RealDictCursor
 
-DB_URL = "postgresql://neondb_owner:npg_bUg8iSfMDax6@ep-quiet-hat-bdkta2rf-pooler.c-8.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
+DB_URL = os.environ["DATABASE_URL"]
 
 def get_conn():
     return psycopg2.connect(DB_URL, cursor_factory=RealDictCursor)

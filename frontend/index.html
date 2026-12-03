@@ -1,0 +1,9 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Кампус · Учебные курсы</title><link rel="stylesheet" href="/style.css"></head><body>
+<header><a href="#courses" class="brand"><b>К</b>Кампус</a><nav><a href="#courses">Курсы</a><a href="#teachers">Преподаватели</a></nav><button id="account">Войти</button></header>
+<main><p id="notice" role="status" hidden></p>
+<section id="catalog" hidden><div class="heading"><div><p class="eyebrow">Учебный реестр</p><h1 id="title"></h1></div><button id="add"></button></div>
+<label class="search">Поиск<input id="search" type="search" placeholder="Начните вводить название"></label><div id="list"></div></section>
+<section id="editor" hidden><a id="back">← К списку</a><h1 id="editTitle"></h1><form id="editForm"><label id="nameLabel">Название<input name="name" required maxlength="150"></label>
+<div id="courseFields"><label>Преподаватель<select name="teacher" aria-label="Преподаватель"></select></label><label>Продолжительность, ч<input name="hours" type="number" min="1" max="2147483647"></label><label>Описание<textarea name="description" maxlength="2000"></textarea></label></div><button>Сохранить</button></form></section>
+<section id="auth" hidden><p class="eyebrow">Личный кабинет</p><h1 id="authTitle">Вход</h1><form id="authForm"><label>Email<input type="email" name="email" required autocomplete="username"></label><label>Пароль<input type="password" name="password" required autocomplete="current-password"></label><button id="submitAuth">Войти</button></form><button class="text" id="switchAuth">Создать аккаунт</button></section>
+<section id="profile" hidden><p class="eyebrow">Личный кабинет</p><h1>Мой профиль</h1><p id="identity"></p><button id="logout">Выйти</button></section></main><script type="module" src="/app.js"></script></body></html>
